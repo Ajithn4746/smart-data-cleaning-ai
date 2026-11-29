@@ -52,7 +52,7 @@ st.caption("Automated Data Quality • Preprocessing • Anomaly Detection • A
 # LOAD DATA WITH CACHE
 # ==========================================
 
-DATA_PATH = Path("output/ml_results.csv")
+DATA_PATH = Path("dashboard_data.csv")
 
 if not DATA_PATH.exists():
     st.error("ML results file not found. Run app.py first.")
